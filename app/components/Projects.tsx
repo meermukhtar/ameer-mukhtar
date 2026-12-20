@@ -90,6 +90,48 @@ const projects: ProjectType[] = [
     cause: "To ensure an inclusive digital experience by automating WCAG 2.0 accessibility audits for modern websites.",
     tags: ["React JS", "Node.js", "WCAG 2.0", "Accessibility"],
   },
+  {
+    title: "Plaza BMS",
+    role: "Full-Stack Developer",
+    description: "Built a multi-tenant SaaS portal for managing multi-city commercial plazas, floors, shops, and multi-seater rooms. Includes flexible daily, weekly, and monthly billing, automated rent reminders (WhatsApp, Email, SMS), defaulter lifecycle tracking, and a unified Superadmin dashboard.",
+    cause: "To centralize commercial plaza occupancy, rent collection, and tenant workflows across multiple locations.",
+    tags: ["Django", "PostgreSQL", "Next.js", "SaaS"],
+  },
+  {
+    title: "POS System",
+    role: "Full-Stack Developer",
+    description: "Engineered a fast, reliable Point of Sale web application supporting billing, product catalog management, sales tracking, and real-time order checkout with a responsive interface and structured relational backend.",
+    cause: "To streamline counter sales, invoicing, and daily transaction tracking for retail and hospitality businesses.",
+    tags: ["Django", "PostgreSQL", "Next.js", "POS"],
+  },
+  {
+    title: "Order Management System",
+    role: "Full-Stack Developer",
+    description: "Developed a restaurant order management system featuring QR-code table ordering, live table status tracking, role-based access (admin, staff, customer), payment records, and an admin Approve/Reject order workflow.",
+    cause: "To digitize dine-in ordering and simplify kitchen and order approval operations.",
+    tags: ["Django", "DRF", "PostgreSQL", "Next.js"],
+  },
+  {
+    title: "HRM Portal (benchtracks)",
+    role: "Full-Stack Developer",
+    description: "Built an enterprise HR and payroll portal covering employee management, biometric and GPS-geofenced attendance, leave tracking, and payroll workflows. Features separate Employee Self-Service and Admin portals with multi-role approval routing.",
+    cause: "To automate attendance verification, leave requests, and payroll administration under one unified system.",
+    tags: ["Django", "PostgreSQL", "Next.js", "HR & Payroll"],
+  },
+  {
+    title: "Hospital Paperless System",
+    role: "Full-Stack Developer",
+    description: "Created a digital hospital management platform designed to replace paper-based records with structured electronic workflows for patient registration, medical records, appointments, and departmental coordination.",
+    cause: "To eliminate manual paperwork and speed up hospital record access and clinical operations.",
+    tags: ["Django", "PostgreSQL", "Next.js", "Healthcare"],
+  },
+  {
+    title: "Online Booking System (Room & Parking)",
+    role: "Full-Stack Developer",
+    description: "Developed a unified reservation platform allowing users to browse availability and book rooms and parking slots online, with real-time slot management and streamlined booking administration.",
+    cause: "To provide a seamless self-service booking experience for both room stays and parking spaces.",
+    tags: ["Django", "PostgreSQL", "Next.js", "Booking"],
+  },
 ];
 
 function TiltCard({ project, index, onClick }: { project: ProjectType; index: number, onClick: () => void }) {
